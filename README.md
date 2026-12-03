@@ -195,7 +195,7 @@ I'm passionate about **data and AI**, with hands-on experience in **AI, data sci
 ---
 
 <!-- ───────────── 9. CURRENTLY LEARNING ───────────── -->
-## 📚 Currently Learning
+## 📚 Currently Learning               
 
 | 🔭 Topic | 🎯 Why |
 |---|---|
